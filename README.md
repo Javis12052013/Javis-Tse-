@@ -22,5 +22,5 @@ While my core background is driving multi-million-dollar enterprise growth and c
 ---
 
 ### 📫 Connect With Me
-* **LinkedIn:** [Add your LinkedIn URL here]
+* **LinkedIn:** (https://www.linkedin.com/in/javis-tse-1205/)
 * **Location:** Greater Toronto Area, Ontario, Canada
